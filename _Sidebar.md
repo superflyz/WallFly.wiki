@@ -1,5 +1,5 @@
 # General
 [Home](home)
 # Something else
-[Test](test)
-[Another](another)
+* [Test](test)
+* [Another](another)
